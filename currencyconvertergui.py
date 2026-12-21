@@ -10,11 +10,10 @@ rates = currenciesdict["rates"]
 
 root = tk.Tk()
 frame = tk.Frame(root, width=300, height=300)
-widgframe = tk.Frame(frame)
-
-title = tk.Label(widgframe, text="Currency Converter")
-title.grid(row=0, column = 3)
+frame.grid(column = 0, row = 0)
 
 
+title = tk.Label(frame, text="Currency Converter")
+title.grid(column = 2, row = 2)
 
 root.mainloop()
