@@ -16,5 +16,6 @@ root.grid_columnconfigure(0, weight=1)
 title = tk.Label(root, text="Currency Converter")
 title.grid(column = 0, row = 0, pady=20)
 
-
+to_currency_button_label = tk.Label(root, text="Currency to convert to: ")
+to_currency_button_label.grid(column = 0, row = 12)
 root.mainloop()
